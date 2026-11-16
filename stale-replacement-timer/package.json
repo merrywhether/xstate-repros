@@ -1,0 +1,7 @@
+{
+  "name": "stale-replacement-timer-repro",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test repro.test.mjs" },
+  "dependencies": { "xstate": "6.0.0-beta.2" }
+}

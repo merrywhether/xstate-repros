@@ -4,6 +4,7 @@ Independent examples for XState issues. Each directory has its own dependency pi
 
 | Reproduction | What it demonstrates | Published-package result |
 | --- | --- | --- |
+| [Stale replacement timer](stale-replacement-timer/) | An already queued timer notification fires a newer timer with the same ID early | Two controls pass; same-ID replacement fails |
 | [Effect actor persistence](effect-pending-root-events/) | A completed child's reply is absent from an immediate persisted snapshot | Two recovery tests fail; slower-Promise and native controls pass |
 | [Effect actor timer fairness](effect-timer-fairness/) | Continuous internal events delay `after` transitions and Effect timeouts | Both timers fire after all 1,501 events |
 | [Durable pending root events](durable-pending-root-events/) | Post-effects checkpoints omit captured child completions and raised root events | Two recovery tests fail |
